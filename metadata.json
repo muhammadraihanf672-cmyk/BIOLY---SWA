@@ -1,0 +1,8 @@
+{
+  "name": "BIOLY - ANGGOTA.",
+  "description": "Make Bio Quickly - AI Social Media Bio Generator & Analyzer",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
